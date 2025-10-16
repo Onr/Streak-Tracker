@@ -1,0 +1,5 @@
+{
+  "name": "Streak Tracker",
+  "description": "A simple application to track the completion of recurring tasks and visualize your consecutive streak based on customizable goals and time periods.",
+  "requestFramePermissions": []
+}
